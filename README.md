@@ -29,7 +29,7 @@ Proyek ini merupakan analisis data eksploratif (Exploratory Data Analysis/EDA) t
 |M1|Labibah|Salma|Trisa|Nurul|
 |M2|Trisa|Salma|Nurul|Labibah|
 |M3|Nurul|Trisa|Labibah|Salma|
-|M4|Salma|Labibah|Nurul|Trisa|
+|M4|Salma|Nurul|Trisa|Labibah|
 
 ## Latar Belakang
 Data penjualan merupakan informasi penting dalam kegiatan usaha ritel. Melalui data transaksi, dapat diketahui barang yang banyak dibeli, jumlah pembelian, harga, serta pola pengeluaran pelanggan. Namun, data tersebut perlu dieksplorasi agar dapat memberikan gambaran yang lebih jelas mengenai aktivitas penjualan.
