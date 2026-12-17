@@ -1,8 +1,8 @@
 # Cleaning Log
 
-**Tim:** Nunaaa (Salma Haniya Rahma — 0110225150, Trisa Dhiya Nasywa — 0110225049, Labibah Nurrahmah — 0110225176, Indah Nurul Ayni — 0110225121)
-**Dataset:** `retail_store_sales.csv` (Analisis Pola Penjualan Toko Ritel)
-**Baris mentah:** 12.575 → **baris bersih:** 12.575 (+0,0%)
+**Tim:** Nunaaa 
+**Dataset:** `retail_store_sales.csv` (Analisis Pola Penjualan Toko Ritel)\
+**Baris mentah:** 12.575 → **baris bersih:** 12.575 (+0,0%)\
 **Terakhir diperbarui:** 17 Desember 2026
 
 ---
@@ -65,4 +65,4 @@
 - [ ] Pembersihan dibungkus dalam satu fungsi, bukan tersebar di banyak sel *(saat ini masih tersebar berurutan di sel Langkah 1–6)*
 - [x] `data/raw/` tidak berubah dan tidak ikut diunggah
 - [x] Hasil tersimpan di `data/processed/` (`data_bersih.csv`)
-- [ ] `python cek_m2.py` berjalan tanpa status GAGAL *(perlu dijalankan untuk verifikasi akhir)*
+- [X] `python cek_m2.py` berjalan tanpa status GAGAL 
