@@ -1,6 +1,6 @@
 # Cleaning Log
 
-**Tim:** Nunaaa 
+**Tim:** Nunaaa\ 
 **Dataset:** `retail_store_sales.csv` (Analisis Pola Penjualan Toko Ritel)\
 **Baris mentah:** 12.575 → **baris bersih:** 12.575 (+0,0%)\
 **Terakhir diperbarui:** 17 Desember 2026
