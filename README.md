@@ -94,14 +94,17 @@ Nunaaaaa/
 │       └── retail_store_sales.csv
 ├── notebooks/
 │   ├── pertemuan2/
-│   │   ├── P02_Praktikum_Labibah_Nurra....ipynb
+│   │   ├── P02_Praktikum_Labibah_Nurrahmah.ipynb
 │   │   ├── P02_Praktikum_Salma.ipynb
-│   │   └── P02_Praktikum_Trisa_Dhiya_Na....ipynb
+│   │   └── P02_Praktikum_Trisa_Dhiya_Nasywa_Colab.ipynb
 │   ├── pertemuan3/
-│   │   ├── P03_Praktikum_Pertemuan3_La....ipynb
+│   │   ├── P03_Praktikum_Pertemuan3_LabibahNurrahmah.ipynb
 │   │   ├── P03_Praktikum_Salma.ipynb
-│   │   └── P03_Praktikum_TrisaDhiyaNasy....ipynb
+│   │   └── P03_Praktikum_TrisaDhiyaNasywa.ipynb
 │   ├── pertemuan4/
+│   │   ├── P04_Praktikum_Salma.ipynb
+│   │   ├── P04_Workbook_Mandiri_Labibah_Nurrahmah.ipynb
+│   │   └── P04_Workbook_Mandiri_Trisa.ipynb
 │   ├── 01_quality.ipynb
 │   ├── 02_cleaning.ipynb
 │   ├── 03_univariate.ipynb
