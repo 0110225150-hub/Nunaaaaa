@@ -87,36 +87,28 @@ Kamus data lengkap: data_dictionary.md
 ## Struktur Repository
 ```text
 Nunaaaaa/
-│
 ├── dataset/
-│   ├── raw/
-│   │   └── retail_store_sales.csv
-│   │
-│   └── processed/
-│       └── data_bersih.csv
-│
+│   ├── processed/
+│   │   └── data_bersih.csv
+│   └── raw/
+│       └── retail_store_sales.csv
 ├── notebooks/
-│   ├── 01_data_quality.ipynb
-│   ├── 02_data_cleaning.ipynb
-│   ├── 03_univariate_analysis.ipynb
-│   ├── 04_multivariate_analysis.ipynb
-│   ├── 05_advanced_analysis.ipynb
-│   │
 │   ├── pertemuan2/
-│   │   ├── P02_Praktikum_Labibah_Nurrahmah.ipynb
+│   │   ├── P02_Praktikum_Labibah_Nurra....ipynb
 │   │   ├── P02_Praktikum_Salma.ipynb
-│   │   └── P02_Praktikum_Trisa_Dhiya_Nasywa_Colab.ipynb
-│   │
+│   │   └── P02_Praktikum_Trisa_Dhiya_Na....ipynb
 │   ├── pertemuan3/
-│   │   ├── P03_Praktikum_Pertemuan3_LabibahNurrahmah.ipynb
+│   │   ├── P03_Praktikum_Pertemuan3_La....ipynb
 │   │   ├── P03_Praktikum_Salma.ipynb
-│   │   └── P03_Praktikum_TrisaDhiyaNasywa.ipynb
-│   │
-│   └── pertemuan4/
-│       ├── P04_Praktikum_Salma.ipynb
-│       ├── P04_Workbook_Mandiri_Labibah_Nurrahmah.ipynb
-│       └── P04_Workbook_Mandiri_Trisa.ipynb
-│
+│   │   └── P03_Praktikum_TrisaDhiyaNasy....ipynb
+│   ├── pertemuan4/
+│   ├── 01_quality.ipynb
+│   ├── 02_cleaning.ipynb
+│   ├── 03_univariate.ipynb
+│   ├── 04_bivariat_multivariat_revisi.ipynb
+│   └── 04_multivariate.ipynb
+├── reports/
+│   └── Data_Quality_Report.pdf
 ├── .gitignore
 ├── AI_usage_log.md
 ├── README.md
