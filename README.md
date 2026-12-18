@@ -26,10 +26,16 @@ Proyek ini merupakan analisis data eksploratif (Exploratory Data Analysis/EDA) t
 ## Pembagian Peran
 |Milestone|Koordinator|Data Engineer|Analis|Penulis|
 |---------|-----------|-------------|------|-------|
-|M1|Labibah|Salma|Trisa|Nurul|
-|M2|Trisa|Salma|Nurul|Labibah|
-|M3|Labibah|Trisa|Salma|Nurul|
-|M4|Salma|Nurul|Trisa|Labibah|
+|M1|Nurul|Salma|-|Trisa|
+|M2|Trisa|Salma|-|Labibah|
+|M3|Labibah|-|Trisa|Nurul|
+|M4|Salma|Trisa, Labibah, Nurul, Salma|-|Labibah|
+|M5|Trisa|Labibah, Nurul|-|Salma|
+
+## Koordinasi Knime M4:
+- Labibah & Trisa (P10 Bagian A-C)
+- Nurul (P11 Bagian A-B)
+- Salma (P11 Bagian C, laporan perbandingan)
 
 ## Latar Belakang
 Data penjualan merupakan informasi penting dalam kegiatan usaha ritel. Melalui data transaksi, dapat diketahui barang yang banyak dibeli, jumlah pembelian, harga, serta pola pengeluaran pelanggan. Namun, data tersebut perlu dieksplorasi agar dapat memberikan gambaran yang lebih jelas mengenai aktivitas penjualan.
