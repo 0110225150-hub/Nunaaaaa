@@ -28,7 +28,7 @@ Proyek ini merupakan analisis data eksploratif (Exploratory Data Analysis/EDA) t
 |---------|-----------|-------------|------|-------|
 |M1|Labibah|Salma|Trisa|Nurul|
 |M2|Trisa|Salma|Nurul|Labibah|
-|M3|Nurul|Trisa|Labibah|Salma|
+|M3|Labibah|Trisa|Salma|Nurul|
 |M4|Salma|Nurul|Trisa|Labibah|
 
 ## Latar Belakang
